@@ -1,0 +1,52 @@
+category: dialect
+title: Regional dialects (আঞ্চলিক ভাষা)
+description: What a word from a regional dialect means in standard Bangla. Every case needs a native speaker of that dialect to review it.
+cases:
+- id: dialect-001
+  prompt: চাটগাঁইয়া আঞ্চলিক ভাষায় 'গম' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: ভালো
+  accept:
+  - ভাল
+  note: review by a native চাটগাঁইয়া speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-002
+  prompt: চাটগাঁইয়া আঞ্চলিক ভাষায় 'পোয়া' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: ছেলে
+  note: review by a native চাটগাঁইয়া speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-003
+  prompt: চাটগাঁইয়া আঞ্চলিক ভাষায় 'হডে' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: কোথায়
+  note: review by a native চাটগাঁইয়া speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-004
+  prompt: সিলেটি আঞ্চলিক ভাষায় 'কিতা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: কী
+  accept:
+  - কি
+  note: review by a native সিলেটি speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-005
+  prompt: সিলেটি আঞ্চলিক ভাষায় 'বালা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: ভালো
+  accept:
+  - ভাল
+  note: review by a native সিলেটি speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-006
+  prompt: সিলেটি আঞ্চলিক ভাষায় 'ফুরি' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: মেয়ে
+  note: review by a native সিলেটি speaker
+  author: hossainbuilds
+  verified: false
+- id: dialect-007
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'কিল্লাই' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: কেন
+  note: review by a native নোয়াখালীর speaker
+  author: hossainbuilds
+  verified: false

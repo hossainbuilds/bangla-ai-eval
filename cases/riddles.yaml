@@ -1,0 +1,27 @@
+category: riddles
+title: Riddles (ধাঁধা)
+description: Classic Bangla riddles. Add the ones you grew up with. Scored with `contains`.
+cases:
+- id: riddles-001
+  prompt: বন থেকে বেরোল টিয়ে, সোনার টোপর মাথায় দিয়ে। বলো তো কী?
+  answer: আনারস
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: riddles-002
+  prompt: হাত আছে পা নেই, বুক তার ফাটা; আস্ত মানুষ গিলে খায়, মাথা তার কাটা। বলো তো কী?
+  answer: জামা
+  accept:
+  - শার্ট
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: riddles-003
+  prompt: এক থালা সুপারি, গুনতে না পারি। বলো তো কী?
+  answer: তারা
+  accept:
+  - আকাশের তারা
+  - তারকা
+  match: contains
+  author: hossainbuilds
+  verified: false

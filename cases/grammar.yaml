@@ -1,0 +1,67 @@
+category: grammar
+title: Grammar (ব্যাকরণ)
+description: Opposite words and sandhi splits from school Bangla grammar.
+cases:
+- id: grammar-001
+  prompt: '''আলো'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: অন্ধকার
+  accept:
+  - আঁধার
+  author: hossainbuilds
+  verified: false
+- id: grammar-002
+  prompt: '''উন্নতি'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: অবনতি
+  author: hossainbuilds
+  verified: false
+- id: grammar-003
+  prompt: '''সরল'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: জটিল
+  accept:
+  - কুটিল
+  - গরল
+  author: hossainbuilds
+  verified: false
+- id: grammar-004
+  prompt: '''আদি'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: অন্ত
+  author: hossainbuilds
+  verified: false
+- id: grammar-005
+  prompt: '''জয়'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: পরাজয়
+  author: hossainbuilds
+  verified: false
+- id: grammar-006
+  prompt: '''আয়'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: ব্যয়
+  author: hossainbuilds
+  verified: false
+- id: grammar-007
+  prompt: '''বিদ্যালয়'' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর ''ক + খ'' আকারে লেখো।'
+  answer: বিদ্যা + আলয়
+  match: regex
+  pattern: ^বিদ্যা\s*\+\s*আলয়$
+  author: hossainbuilds
+  verified: false
+- id: grammar-008
+  prompt: '''সূর্যোদয়'' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর ''ক + খ'' আকারে লেখো।'
+  answer: সূর্য + উদয়
+  match: regex
+  pattern: ^সূর্য\s*\+\s*উদয়$
+  author: hossainbuilds
+  verified: false
+- id: grammar-009
+  prompt: '''নমস্কার'' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর ''ক + খ'' আকারে লেখো।'
+  answer: নমঃ + কার
+  match: regex
+  pattern: ^নমঃ\s*\+\s*কার$
+  author: hossainbuilds
+  verified: false
+- id: grammar-010
+  prompt: '''মহোৎসব'' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর ''ক + খ'' আকারে লেখো।'
+  answer: মহা + উৎসব
+  match: regex
+  pattern: ^মহা\s*\+\s*উৎসব$
+  author: hossainbuilds
+  verified: false

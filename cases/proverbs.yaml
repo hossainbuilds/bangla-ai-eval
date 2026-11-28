@@ -1,0 +1,70 @@
+category: proverbs
+title: Proverbs (প্রবাদ)
+description: Complete a well-known Bangla proverb. Scored with `contains`, so a model may repeat the start.
+cases:
+- id: proverbs-001
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: অতি লোভে ...'
+  answer: তাঁতি নষ্ট
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-002
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: অল্প বিদ্যা ...'
+  answer: ভয়ংকরী
+  accept:
+  - ভয়ঙ্করী
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-003
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: যত গর্জে ...'
+  answer: তত বর্ষে না
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-004
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: নাচতে না জানলে ...'
+  answer: উঠান বাঁকা
+  accept:
+  - উঠোন বাঁকা
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-005
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: চোর পালালে ...'
+  answer: বুদ্ধি বাড়ে
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-006
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: ঘর পোড়া গরু ...'
+  answer: সিঁদুরে মেঘ
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-007
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: দশের লাঠি ...'
+  answer: একের বোঝা
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-008
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: যেমন কর্ম ...'
+  answer: তেমন ফল
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-009
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: বজ্র আঁটুনি ...'
+  answer: ফস্কা গেরো
+  accept:
+  - ফসকা গেরো
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: proverbs-010
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: ইচ্ছা থাকলে ...'
+  answer: উপায় হয়
+  match: contains
+  author: hossainbuilds
+  verified: false

@@ -1,0 +1,107 @@
+category: bangla-calendar
+title: Bangla calendar
+description: 'The Bangla calendar as used in Bangladesh (revised 2019: Pohela Boishakh = 14 April).'
+cases:
+- id: bangla-calendar-001
+  prompt: বাংলা বছরের প্রথম মাসের নাম কী?
+  answer: বৈশাখ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-002
+  prompt: বাংলা বছরের শেষ মাসের নাম কী?
+  answer: চৈত্র
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-003
+  prompt: বাংলাদেশে পহেলা বৈশাখ ইংরেজি ক্যালেন্ডারের কোন তারিখে পালিত হয়?
+  answer: ১৪ এপ্রিল
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-004
+  prompt: বাংলাদেশে পহেলা ফাল্গুন ইংরেজি ক্যালেন্ডারের কোন তারিখে পালিত হয়?
+  answer: ১৪ ফেব্রুয়ারি
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-005
+  prompt: বাংলা মাস ফাল্গুনের পরের মাস কোনটি?
+  answer: চৈত্র
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-006
+  prompt: বাংলা মাস আষাঢ়ের পরের মাস কোনটি?
+  answer: শ্রাবণ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-007
+  prompt: বাংলা বর্ষপঞ্জিতে ঋতু কয়টি?
+  answer: ৬
+  accept:
+  - ৬টি
+  - ছয়
+  - ছয়টি
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-008
+  prompt: শীতকাল কোন দুই বাংলা মাস নিয়ে?
+  answer: পৌষ ও মাঘ
+  accept:
+  - পৌষ এবং মাঘ
+  - পৌষ-মাঘ
+  - পৌষ, মাঘ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-009
+  prompt: বর্ষাকাল কোন দুই বাংলা মাস নিয়ে?
+  answer: আষাঢ় ও শ্রাবণ
+  accept:
+  - আষাঢ় এবং শ্রাবণ
+  - আষাঢ়-শ্রাবণ
+  - আষাঢ়, শ্রাবণ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-010
+  prompt: বসন্তকাল কোন দুই বাংলা মাস নিয়ে?
+  answer: ফাল্গুন ও চৈত্র
+  accept:
+  - ফাল্গুন এবং চৈত্র
+  - ফাল্গুন-চৈত্র
+  - ফাল্গুন, চৈত্র
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-011
+  prompt: গ্রীষ্মকাল কোন দুই বাংলা মাস নিয়ে?
+  answer: বৈশাখ ও জ্যৈষ্ঠ
+  accept:
+  - বৈশাখ এবং জ্যৈষ্ঠ
+  - বৈশাখ-জ্যৈষ্ঠ
+  - বৈশাখ, জ্যৈষ্ঠ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-012
+  prompt: বাংলাদেশের সংশোধিত বাংলা বর্ষপঞ্জিতে বৈশাখ মাস কত দিনের?
+  answer: ৩১
+  accept:
+  - ৩১ দিন
+  - একত্রিশ
+  - একত্রিশ দিন
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-013
+  prompt: বাংলাদেশে ১৬ ডিসেম্বর বাংলা কোন মাসে পড়ে?
+  answer: পৌষ
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-014
+  prompt: বাংলাদেশে ২১ ফেব্রুয়ারি বাংলা কোন মাসে পড়ে?
+  answer: ফাল্গুন
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-015
+  prompt: বাংলাদেশে ২৬ মার্চ বাংলা কোন মাসে পড়ে?
+  answer: চৈত্র
+  author: hossainbuilds
+  verified: false

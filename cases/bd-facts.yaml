@@ -1,0 +1,132 @@
+category: bd-facts
+title: Bangladesh facts
+description: 'Stable, well-known facts about Bangladesh: national symbols, dates, places, food. No politics.'
+cases:
+- id: bd-facts-001
+  prompt: বাংলাদেশের রাজধানীর নাম কী?
+  answer: ঢাকা
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-002
+  prompt: বাংলাদেশের জাতীয় ফুলের নাম কী?
+  answer: শাপলা
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-003
+  prompt: বাংলাদেশের জাতীয় ফলের নাম কী?
+  answer: কাঁঠাল
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-004
+  prompt: বাংলাদেশের জাতীয় পাখির নাম কী?
+  answer: দোয়েল
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-005
+  prompt: বাংলাদেশের জাতীয় পশুর নাম কী?
+  answer: রয়েল বেঙ্গল টাইগার
+  accept:
+  - রয়েল বেঙ্গল বাঘ
+  - বাঘ
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-006
+  prompt: বাংলাদেশের মুদ্রার নাম কী?
+  answer: টাকা
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-007
+  prompt: বাংলাদেশের স্বাধীনতা দিবস কোন তারিখে?
+  answer: ২৬ মার্চ
+  accept:
+  - ২৬শে মার্চ
+  - ২৬ শে মার্চ
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-008
+  prompt: বাংলাদেশের বিজয় দিবস কোন তারিখে?
+  answer: ১৬ ডিসেম্বর
+  accept:
+  - ১৬ই ডিসেম্বর
+  - ১৬ ই ডিসেম্বর
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-009
+  prompt: আন্তর্জাতিক মাতৃভাষা দিবস কোন তারিখে?
+  answer: ২১ ফেব্রুয়ারি
+  accept:
+  - ২১শে ফেব্রুয়ারি
+  - একুশে ফেব্রুয়ারি
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-010
+  prompt: পৃথিবীর দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকত বাংলাদেশের কোন জেলায়?
+  answer: কক্সবাজার
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-011
+  prompt: পৃথিবীর বৃহত্তম ম্যানগ্রোভ বনের নাম কী?
+  answer: সুন্দরবন
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-012
+  prompt: বাংলাদেশের জাতীয় কবি কে?
+  answer: কাজী নজরুল ইসলাম
+  accept:
+  - নজরুল ইসলাম
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-013
+  prompt: বাংলাদেশের জাতীয় সংগীত 'আমার সোনার বাংলা' কে লিখেছেন?
+  answer: রবীন্দ্রনাথ ঠাকুর
+  accept:
+  - রবীন্দ্রনাথ
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-014
+  prompt: পদ্মা সেতু কোন সালে যান চলাচলের জন্য খুলে দেওয়া হয়?
+  answer: ২০২২
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-015
+  prompt: বাংলাদেশে মোট কয়টি জেলা আছে?
+  answer: ৬৪
+  accept:
+  - ৬৪টি
+  fold_digits: true
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-016
+  prompt: চট্টগ্রামের ঐতিহ্যবাহী যে বড় ভোজে গরুর মাংস রান্না করে অনেক মানুষকে খাওয়ানো হয়, তার নাম কী?
+  answer: মেজবান
+  accept:
+  - মেজবানি
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-017
+  prompt: রাজশাহী কোন ফলের জন্য সবচেয়ে বিখ্যাত?
+  answer: আম
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-018
+  prompt: বগুড়া কোন মিষ্টি খাবারের জন্য বিখ্যাত?
+  answer: দই
+  accept:
+  - মিষ্টি দই
+  - বগুড়ার দই
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-019
+  prompt: নাটোরের বিখ্যাত মিষ্টির নাম কী?
+  answer: কাঁচাগোল্লা
+  author: hossainbuilds
+  verified: false
+- id: bd-facts-020
+  prompt: সিলেট অঞ্চল কোন পানীয়ের বাগানের জন্য বিখ্যাত?
+  answer: চা
+  author: hossainbuilds
+  verified: false
