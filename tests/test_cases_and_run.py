@@ -74,3 +74,21 @@ def test_hardest_ranks_cases_by_failures_and_ignores_errors():
     md = hall_of_fame_markdown(ranked)
     assert "2/2" in md and "প্রশ্ন demo-001" in md
     assert hall_of_fame_markdown([]).startswith("_No model")
+
+
+def test_export_records_have_stable_schema(tmp_path):
+    import json
+    from bangla_eval.cases import load_all
+    from bangla_eval.export import write_jsonl
+
+    out = tmp_path / "test.jsonl"
+    n = write_jsonl(load_all(), out)
+    rows = [json.loads(line) for line in out.read_text(encoding="utf-8").splitlines()]
+    assert n == len(rows) > 0
+    keys = set(rows[0])
+    for r in rows:
+        assert set(r) == keys
+        assert all(v is not None for v in r.values())
+        assert isinstance(r["accept"], list)
+        if r["match"] != "regex":
+            assert r["answer"] in r["accept"]

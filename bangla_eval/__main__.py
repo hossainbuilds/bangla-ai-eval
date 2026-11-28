@@ -7,7 +7,7 @@ import json
 import sys
 from pathlib import Path
 
-from .cases import CASES_DIR, ROOT, load_all, validate
+from .cases import CASES_DIR, RESULTS_DIR, load_all, validate
 from .providers import Anthropic, Mock, OpenAICompatible
 from .run import hall_of_fame_markdown, hardest, markdown_table, run, save, summarize
 
@@ -97,6 +97,19 @@ def cmd_hardest(args) -> int:
     return 0
 
 
+def cmd_export(args) -> int:
+    from .export import write_jsonl
+    files = load_all(Path(args.cases))
+    problems = validate(files)
+    if problems:
+        print(f"✗ {len(problems)} problem(s); run `validate` and fix them before exporting")
+        return 1
+    out = Path(args.out)
+    n = write_jsonl(files, out)
+    print(f"wrote {n} cases → {out}")
+    return 0
+
+
 def main(argv=None) -> int:
     _utf8_stdout()
     p = argparse.ArgumentParser(prog="bangla_eval", description="Open benchmark for AI models on Bangla.")
@@ -114,22 +127,25 @@ def main(argv=None) -> int:
     r.add_argument("--api-key-env", help="name of the env var holding the API key")
     r.add_argument("--only-verified", action="store_true", help="skip cases not yet checked by a reviewer")
     r.add_argument("--limit", type=int, help="run only the first N cases")
-    r.add_argument("--out", default=str(ROOT / "results"))
+    r.add_argument("--out", default=str(RESULTS_DIR))
     r.add_argument("--quiet", action="store_true")
 
     rep = sub.add_parser("report", help="markdown table from result files")
     rep.add_argument("files", nargs="*")
-    rep.add_argument("--out", default=str(ROOT / "results"))
+    rep.add_argument("--out", default=str(RESULTS_DIR))
 
     h = sub.add_parser("hardest", help="Hall of Fame: questions that models got wrong")
     h.add_argument("files", nargs="*")
-    h.add_argument("--out", default=str(ROOT / "results"))
+    h.add_argument("--out", default=str(RESULTS_DIR))
     h.add_argument("--min-failed", type=int, default=1)
     h.add_argument("--top", type=int, default=20)
 
+    e = sub.add_parser("export", help="write all cases as one JSONL file (Hugging Face / lm-eval)")
+    e.add_argument("--out", default="test.jsonl")
+
     args = p.parse_args(argv)
     return {"validate": cmd_validate, "stats": cmd_stats, "run": cmd_run, "report": cmd_report,
-            "hardest": cmd_hardest}[args.cmd](args)
+            "hardest": cmd_hardest, "export": cmd_export}[args.cmd](args)
 
 
 if __name__ == "__main__":

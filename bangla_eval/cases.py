@@ -8,8 +8,13 @@ from pathlib import Path
 
 import yaml
 
-ROOT = Path(__file__).resolve().parent.parent
-CASES_DIR = ROOT / "cases"
+PKG_DIR = Path(__file__).resolve().parent
+ROOT = PKG_DIR.parent
+# In a git checkout the cases live at the repo root; in an installed wheel
+# they are bundled inside the package (see pyproject.toml force-include).
+IN_REPO = (ROOT / "pyproject.toml").is_file() and (ROOT / "cases").is_dir()
+CASES_DIR = ROOT / "cases" if IN_REPO else PKG_DIR / "cases"
+RESULTS_DIR = ROOT / "results" if IN_REPO else Path.cwd() / "results"
 
 MATCH_MODES = {"exact", "contains", "regex"}
 CASE_KEYS = {"id", "prompt", "answer", "accept", "match", "pattern", "fold_digits", "note", "author", "verified"}

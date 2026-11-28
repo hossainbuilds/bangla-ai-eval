@@ -7,3 +7,6 @@ venv/
 .env.*
 # Raw run output stays local until reviewed; published results go in results/published/
 results/*.json
+dist/
+build/
+*.egg-info/
