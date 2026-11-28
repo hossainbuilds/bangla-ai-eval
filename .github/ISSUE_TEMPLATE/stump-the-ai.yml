@@ -1,0 +1,50 @@
+name: "🏆 AI কে হারাও / Stump the AI"
+description: এমন একটা প্রশ্ন যেটা যেকোনো বাংলাদেশি পারে, কিন্তু AI ভুল করে / A question any Bangladeshi knows but AI gets wrong
+title: "[Stump the AI] "
+labels: ["stump-the-ai", "new-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ধন্যবাদ! নিজে PR দিতে পারলে আরো ভালো, তাহলে আপনার নাম contributor হিসেবে থাকবে ([কীভাবে](https://github.com/hossainbuilds/bangla-ai-eval/blob/main/CONTRIBUTING.md))। না পারলে এখানে লিখুন, আমরা যোগ করে দেব।
+  - type: input
+    id: question
+    attributes:
+      label: প্রশ্ন / Question
+      placeholder: "চাটগাঁইয়া ভাষায় 'গম' শব্দের প্রমিত বাংলা কী?"
+    validations:
+      required: true
+  - type: input
+    id: answer
+    attributes:
+      label: সঠিক উত্তর / Correct answer
+      placeholder: "ভালো"
+    validations:
+      required: true
+  - type: input
+    id: accept
+    attributes:
+      label: অন্য সঠিক বানান (যদি থাকে) / Other accepted spellings
+      placeholder: "ভাল"
+  - type: textarea
+    id: ai-answer
+    attributes:
+      label: কোন AI কী ভুল উত্তর দিয়েছে? / Which AI answered what?
+      description: স্ক্রিনশট দিতে পারেন / Screenshots welcome
+      placeholder: "ChatGPT বলেছে: 'গম মানে wheat'"
+  - type: dropdown
+    id: category
+    attributes:
+      label: বিষয় / Category
+      options: [dialect, proverbs, riddles, grammar, number-words, banglish, bd-facts, bangla-calendar, taka-format, digits, "নতুন বিষয় / new category"]
+    validations:
+      required: true
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: নিশ্চিত করুন / Please confirm
+      options:
+        - label: উত্তরটা আমি নিজে নিশ্চিতভাবে জানি (AI এর উপর ভরসা করে না) / I know this answer myself
+          required: true
+        - label: প্রশ্নে রাজনীতি, ধর্মীয় বিতর্ক বা কোনো ব্যক্তিকে নিয়ে বিতর্ক নেই / No politics, religious disputes or claims about individuals
+          required: true

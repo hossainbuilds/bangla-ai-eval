@@ -1,0 +1,24 @@
+name: "✏️ ভুল উত্তর বা বানান / Wrong answer or spelling"
+description: কোনো প্রশ্নের উত্তর ভুল, অস্পষ্ট, বা কোনো প্রচলিত বানান বাদ পড়েছে / A case's answer is wrong, unclear, or missing a common spelling
+title: "[Fix] "
+labels: ["case-fix"]
+body:
+  - type: input
+    id: case-id
+    attributes:
+      label: Case ID
+      placeholder: "number-words-013"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: সমস্যা কী? / What's wrong?
+      placeholder: "'তেহাত্তর' বানানও খুব প্রচলিত, accept এ যোগ করা দরকার"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: সূত্র (যদি থাকে) / Source, if any
+      placeholder: "বাংলা একাডেমি অভিধান, পাঠ্যবই..."

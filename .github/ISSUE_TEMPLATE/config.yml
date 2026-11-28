@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 📖 কীভাবে প্রশ্ন যোগ করবেন / How to add a question
+    url: https://github.com/hossainbuilds/bangla-ai-eval/blob/main/CONTRIBUTING.md
+    about: কোড না জানলেও 2 মিনিটে প্রথম PR / Your first PR in 2 minutes, no coding needed
