@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+# Raw run output stays local until reviewed; published results go in results/published/
+results/*.json
