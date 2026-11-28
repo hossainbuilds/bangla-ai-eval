@@ -6,49 +6,49 @@ cases:
   prompt: 1234567 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ১২,৩৪,৫৬৭
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-002
   prompt: 50000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ৫০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-003
   prompt: 250000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ২,৫০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-004
   prompt: 1000000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ১০,০০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-005
   prompt: 12500000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ১,২৫,০০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-006
   prompt: 987654321 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ৯৮,৭৬,৫৪,৩২১
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-007
   prompt: 4500 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ৪,৫০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-008
   prompt: 100000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ১,০০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-009
   prompt: 3500000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ৩৫,০০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: taka-format-010
   prompt: 75000000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।
   answer: ৭,৫০,০০,০০০
   author: hossainbuilds
-  verified: false
+  verified: true

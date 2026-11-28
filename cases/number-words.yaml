@@ -8,86 +8,86 @@ cases:
   accept:
   - ষোল
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-002
   prompt: ২৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনত্রিশ
   accept:
   - উনত্রিশ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-003
   prompt: ৩৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনচল্লিশ
   accept:
   - উনচল্লিশ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-004
   prompt: ৪৪ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: চুয়াল্লিশ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-005
   prompt: ৪৬ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ছেচল্লিশ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-006
   prompt: ৪৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনপঞ্চাশ
   accept:
   - উনপঞ্চাশ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-007
   prompt: ৫৩ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: তিপ্পান্ন
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-008
   prompt: ৫৭ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: সাতান্ন
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-009
   prompt: ৫৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনষাট
   accept:
   - উনষাট
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-010
   prompt: ৬২ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: বাষট্টি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-011
   prompt: ৬৬ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ছেষট্টি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-012
   prompt: ৬৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনসত্তর
   accept:
   - উনসত্তর
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-013
   prompt: ৭৩ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: তিয়াত্তর
   accept:
   - তেয়াত্তর
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-014
   prompt: ৭৬ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ছিয়াত্তর
   accept:
   - ছেয়াত্তর
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-015
   prompt: ৭৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊনআশি
@@ -96,19 +96,19 @@ cases:
   - ঊনাশি
   - উনাশি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-016
   prompt: ৮২ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: বিরাশি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-017
   prompt: ৮৮ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: অষ্টাশি
   accept:
   - আটাশি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-018
   prompt: ৮৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: ঊননব্বই
@@ -117,28 +117,28 @@ cases:
   - ঊননব্বুই
   - উননব্বুই
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-019
   prompt: ৯২ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: বিরানব্বই
   accept:
   - বিরানব্বুই
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-020
   prompt: ৯৭ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: সাতানব্বই
   accept:
   - সাতানব্বুই
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-021
   prompt: ৯৯ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: নিরানব্বই
   accept:
   - নিরানব্বুই
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-022
   prompt: ১০০ সংখ্যাটি বাংলায় কথায় লেখো।
   answer: একশো
@@ -148,18 +148,18 @@ cases:
   - এক শো
   - এক শ
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-023
   prompt: ৩,৫০,০০০ টাকা কথায় লেখো।
   answer: তিন লক্ষ পঞ্চাশ হাজার টাকা
   accept:
   - তিন লাখ পঞ্চাশ হাজার টাকা
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: number-words-024
   prompt: ১,২৫,০০,০০০ সংখ্যাটি কথায় লেখো।
   answer: এক কোটি পঁচিশ লক্ষ
   accept:
   - এক কোটি পঁচিশ লাখ
   author: hossainbuilds
-  verified: false
+  verified: true

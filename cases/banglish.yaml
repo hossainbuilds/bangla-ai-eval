@@ -8,31 +8,31 @@ cases:
   accept:
   - আমি তোমাকে ভালবাসি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-002
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): kemon acho?'
   answer: কেমন আছো?
   accept:
   - কেমন আছ?
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-003
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): ajke onek gorom'
   answer: আজকে অনেক গরম
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-004
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): bhai, dam koto?'
   answer: ভাই, দাম কত?
   accept:
   - ভাই দাম কত?
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-005
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): ami bazare jacchi'
   answer: আমি বাজারে যাচ্ছি
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-006
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): khub valo laglo'
   answer: খুব ভালো লাগলো
@@ -41,7 +41,7 @@ cases:
   - খুব ভালো লাগল
   - খুব ভাল লাগলো
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-007
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): order ta kobe pabo?'
   answer: অর্ডারটা কবে পাবো?
@@ -49,9 +49,9 @@ cases:
   - অর্ডারটা কবে পাব?
   - অর্ডার টা কবে পাবো?
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: banglish-008
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): delivery charge koto?'
   answer: ডেলিভারি চার্জ কত?
   author: hossainbuilds
-  verified: false
+  verified: true

@@ -42,7 +42,7 @@ These mistakes matter when businesses here use AI for invoices, customer chat an
 
 Clicking ➕ opens the file in GitHub's editor. GitHub makes your own copy (fork) automatically, so you just add your question at the bottom and press **Propose changes**. Have an idea for a whole new category? [Create a new file](https://github.com/hossainbuilds/bangla-ai-eval/new/main/cases).
 
-Run `python -m bangla_eval stats` for live counts. In v0.1, cases are still marked `verified: false` until a second native speaker reviews them. Use `--only-verified` to score only reviewed cases.
+Run `python -m bangla_eval stats` for live counts. Every v0.1 case has been reviewed by a native speaker (`verified: true`). New contributions start as `verified: false` until a reviewer checks them. Use `--only-verified` to score only reviewed cases.
 
 ## Run it
 
@@ -72,7 +72,7 @@ Each run is saved to `results/` with every prompt, response and score, so any nu
 
 ## Results
 
-*Coming with v0.2, once all cases are reviewed.* Scores are published together with the raw responses.
+*Coming soon: the first model runs.* Scores are published together with every raw response, so anyone can check them.
 
 ### 🏆 Hall of Fame: questions AI got wrong
 

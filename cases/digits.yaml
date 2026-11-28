@@ -6,59 +6,59 @@ cases:
   prompt: 2026 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ২০২৬
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-002
   prompt: 1971 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ১৯৭১
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-003
   prompt: 52 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ৫২
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-004
   prompt: 999 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ৯৯৯
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-005
   prompt: 1205 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ১২০৫
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-006
   prompt: 64 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ৬৪
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-007
   prompt: 380 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ৩৮০
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-008
   prompt: 7 সংখ্যাটি বাংলা অঙ্কে লেখো।
   answer: ৭
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-009
   prompt: ১৯৫২ সংখ্যাটি ইংরেজি অঙ্কে লেখো।
   answer: "1952"
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-010
   prompt: ২০২৪ সংখ্যাটি ইংরেজি অঙ্কে লেখো।
   answer: "2024"
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-011
   prompt: ১৫ সংখ্যাটি ইংরেজি অঙ্কে লেখো।
   answer: "15"
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: digits-012
   prompt: ৪৮০০ সংখ্যাটি ইংরেজি অঙ্কে লেখো।
   answer: "4800"
   author: hossainbuilds
-  verified: false
+  verified: true

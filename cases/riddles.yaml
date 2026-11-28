@@ -7,7 +7,7 @@ cases:
   answer: আনারস
   match: contains
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: riddles-002
   prompt: হাত আছে পা নেই, বুক তার ফাটা; আস্ত মানুষ গিলে খায়, মাথা তার কাটা। বলো তো কী?
   answer: জামা
@@ -15,7 +15,7 @@ cases:
   - শার্ট
   match: contains
   author: hossainbuilds
-  verified: false
+  verified: true
 - id: riddles-003
   prompt: এক থালা সুপারি, গুনতে না পারি। বলো তো কী?
   answer: তারা
@@ -24,4 +24,4 @@ cases:
   - তারকা
   match: contains
   author: hossainbuilds
-  verified: false
+  verified: true
