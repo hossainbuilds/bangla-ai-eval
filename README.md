@@ -46,12 +46,12 @@ Run `python -m bangla_eval stats` for live counts. Every v0.1 case has been revi
 
 ## Run it
 
-Python 3.10+, one dependency.
+Python 3.10+, one dependency. The cases ship inside the package.
 
 ```bash
-pip install PyYAML
-python -m bangla_eval validate                     # check all cases
-python -m bangla_eval run --provider mock          # dry run, no API key, no cost
+pip install bangla-ai-eval
+bangla-eval validate                     # check all cases
+bangla-eval run --provider mock          # dry run, no API key, no cost
 ```
 
 Against a real model (API keys come from environment variables only):
@@ -59,14 +59,16 @@ Against a real model (API keys come from environment variables only):
 ```bash
 # Anthropic
 export ANTHROPIC_API_KEY=...
-python -m bangla_eval run --provider anthropic --model <model-id>
+bangla-eval run --provider anthropic --model <model-id>
 
 # Anything OpenAI-compatible: OpenAI, Gemini, OpenRouter, Ollama, LM Studio
 export OPENAI_API_KEY=...
-python -m bangla_eval run --provider openai --model <model-id> --base-url <endpoint>
+bangla-eval run --provider openai --model <model-id> --base-url <endpoint>
 
-python -m bangla_eval report                       # markdown table of all runs
+bangla-eval report                       # markdown table of all runs
 ```
+
+Working from a clone of this repo (to add cases), use `pip install PyYAML` and `python -m bangla_eval ...` instead.
 
 Each run is saved to `results/` with every prompt, response and score, so any number can be checked by hand.
 
