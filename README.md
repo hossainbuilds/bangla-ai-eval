@@ -6,6 +6,10 @@
 
 [![CI](https://github.com/hossainbuilds/bangla-ai-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/hossainbuilds/bangla-ai-eval/actions/workflows/ci.yml)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
+[![PyPI](https://img.shields.io/pypi/v/bangla-ai-eval)](https://pypi.org/project/bangla-ai-eval/)
+[![Hugging Face dataset](https://img.shields.io/badge/%F0%9F%A4%97%20dataset-Hossainbd%2Fbangla--ai--eval-yellow)](https://huggingface.co/datasets/Hossainbd/bangla-ai-eval)
+
+Also on Hugging Face: `load_dataset("Hossainbd/bangla-ai-eval")`.
 
 ## Why
 
