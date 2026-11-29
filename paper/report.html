@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>bangla-ai-eval v0.1: technical report</title>
+<style>
+  @page { size: A4; margin: 20mm 18mm 20mm 18mm; }
+  :root { --ink: #1a1a1a; --muted: #555; --rule: #c8c8c8; --shade: #f3f3f1; }
+  html { background: #fff; }
+  body {
+    font-family: "Cambria", "Georgia", "Nirmala UI", "Noto Sans Bengali", serif;
+    font-size: 10.5pt; line-height: 1.45; color: var(--ink); background: #fff;
+    max-width: 175mm; margin: 0 auto;
+  }
+  .bn, td.bn, span.bn { font-family: "Nirmala UI", "Noto Sans Bengali", "Vrinda", sans-serif; font-size: 0.95em; }
+  h1 { font-size: 17pt; line-height: 1.25; margin: 0 0 6pt; text-align: center; font-weight: 700; }
+  .authors { text-align: center; margin: 0 0 2pt; font-size: 11pt; }
+  .affil { text-align: center; color: var(--muted); font-size: 9.5pt; margin: 0 0 14pt; }
+  .abstract { margin: 0 8mm 14pt; font-size: 9.8pt; }
+  .abstract h2 { text-align: center; font-size: 10.5pt; margin: 0 0 4pt; }
+  h2 { font-size: 12pt; margin: 16pt 0 5pt; break-after: avoid; }
+  h3 { font-size: 10.8pt; margin: 11pt 0 3pt; break-after: avoid; }
+  p { margin: 0 0 7pt; text-align: justify; hyphens: auto; }
+  ul, ol { margin: 0 0 7pt; padding-left: 18pt; }
+  li { margin-bottom: 2pt; }
+  code { font-family: "Consolas", "Courier New", monospace; font-size: 0.9em; }
+  table { border-collapse: collapse; width: 100%; margin: 4pt 0 4pt; font-size: 9.2pt; break-inside: avoid; }
+  th, td { border-bottom: 1px solid var(--rule); padding: 3pt 5pt; text-align: left; vertical-align: top; }
+  thead th { border-top: 1.5px solid var(--ink); border-bottom: 1px solid var(--ink); }
+  tbody tr:last-child td { border-bottom: 1.5px solid var(--ink); }
+  td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+  tr.total td { font-weight: 700; }
+  .caption { font-size: 9pt; color: var(--muted); margin: 2pt 0 10pt; text-align: left; }
+  .refs li { font-size: 9.2pt; margin-bottom: 4pt; text-align: left; }
+  .box { background: var(--shade); padding: 6pt 9pt; margin: 4pt 0 9pt; font-size: 9.5pt; break-inside: avoid; }
+  a { color: inherit; }
+</style>
+</head>
+<body>
+
+<h1>bangla-ai-eval: A Small, Open Benchmark of Everyday Bangla Tasks for Large Language Models<br><span style="font-size:12pt;font-weight:400">Technical report, version 0.1</span></h1>
+<p class="authors">Mohammed Hossain</p>
+<p class="affil">Independent researcher, Bangladesh &middot; github.com/hossainbuilds &middot; 29 November 2026</p>
+
+<div class="abstract">
+<h2>Abstract</h2>
+<p>Large language models often read as fluent in Bangla while failing on things a Bangladeshi gets right without thinking: irregular number words, the revised Bangla calendar, regional dialect words, and the second half of common proverbs. We release <b>bangla-ai-eval</b>, an open benchmark of 119 short-answer test cases in ten categories, every one written and checked by a native speaker. The cases test everyday knowledge, not translated English benchmarks. Scoring is deterministic, with Unicode-aware normalization and explicit lists of accepted spellings, and every response is saved so each score can be checked by hand. We evaluate two freely available models, ERNIE 5.5 Flash (preview) and Nemotron 3 Ultra. They score 78.2% and 74.8%. Both are near-perfect on number and currency formatting, but both score 14% on regional dialect words and 20% on proverbs. Only one of three riddles is solved. We also see one model write Hindi number words in Devanagari script inside Bangla answers, and the specific cases where this happens change between two runs at temperature 0. The benchmark, runner and results are available as a Python package (<code>pip install bangla-ai-eval</code>), a Hugging Face dataset, and a GitHub repository that accepts new cases from non-programmers.</p>
+</div>
+
+<h2>1&nbsp;&nbsp;Introduction</h2>
+<p>Bangla has well over 200 million speakers, and most widely used language models will answer in it. Fluent output is not the same as correct output, though. A model that writes grammatical Bangla prose can still get simple things wrong. In our runs, one model wrote <span class="bn">৫৩</span> (53) as <span class="bn">তিরান্ন</span>, which is not a Bangla word, instead of <span class="bn">তিপ্পান্ন</span>. The other placed Pohela Falgun on 13 February instead of 14 February, and translated the Chittagonian word <span class="bn">গম</span> as <span class="bn">গামছা</span> (a towel) instead of <span class="bn">ভালো</span> (good).</p>
+<p>Existing Bangla benchmarks mostly measure classic NLP tasks or are built from translated English data (Section 2). We wanted something narrower and more practical. It should check whether a model can be trusted with the small, concrete things that appear in everyday Bangladeshi use: writing an amount of taka in words, formatting a number with lakh and crore commas, transliterating Banglish text, or knowing which sweet Natore is famous for.</p>
+<p>This report makes four contributions:</p>
+<ol>
+<li>A set of 119 native, short-answer test cases in ten categories, each with a canonical answer and any other accepted spellings (Section 3).</li>
+<li>A transparent scorer and runner with one dependency. It works with any OpenAI-compatible endpoint or the Anthropic API and stores every prompt, response and verdict.</li>
+<li>Baseline results for two freely available models, with a per-category error analysis (Sections 5 and 6).</li>
+<li>A contribution path for native speakers who do not write code. Each category file has a one-click edit link, and new cases stay marked unverified until a reviewer checks them.</li>
+</ol>
+
+<h2>2&nbsp;&nbsp;Related work</h2>
+<p><b>Bangla NLU benchmarks.</b> BanglaBERT [1] introduced the BLUB benchmark, which covers classification, natural language inference, named entity recognition and question answering. It was designed for encoder models and fine-tuning, not for zero-shot short answers from chat models.</p>
+<p><b>LLM evaluation in Bangla.</b> BenLLMEval [2] evaluated large language models on a range of existing Bengali NLP tasks. TituLLMs [3] introduced five Bangla benchmarking datasets alongside its models, and several of these are now available as tasks in EleutherAI's lm-evaluation-harness [7].</p>
+<p><b>Culture and dialect.</b> Recent work targets cultural competence directly. BanglaSocialBench [4] covers sociopragmatic use: address terms, kinship reasoning and social customs, in 1,719 instances verified by native speakers. BanglaVerse [5] evaluates vision-language models on Bengali culture across regional dialects. Vashantor [6] provides a large parallel corpus for translating regional dialects into standard Bangla.</p>
+<p><b>How this work differs.</b> bangla-ai-eval is much smaller than these datasets and does not try to replace them. Its focus is narrow: everyday factual and formatting tasks, with exactly checkable answers, run by one command and growing by community contribution. Its dialect category tests word-level knowledge of standard-Bangla equivalents, which is a smaller target than dialect-to-standard translation [6]. Our categories also include things we did not find in the benchmarks above: lakh/crore digit grouping, taka amounts in words, the 2019 revision of the Bangladeshi Bangla calendar, and Banglish transliteration.</p>
+
+<h2>3&nbsp;&nbsp;The benchmark</h2>
+<h3>3.1&nbsp;&nbsp;Categories</h3>
+<table>
+<thead><tr><th>Category</th><th class="num">Cases</th><th>What it tests</th><th>Example prompt &rarr; answer</th></tr></thead>
+<tbody>
+<tr><td>bangla-calendar</td><td class="num">15</td><td>Month names, month lengths and Gregorian dates in the revised (2019) Bangladeshi calendar</td><td class="bn">বাংলাদেশে পহেলা ফাল্গুন ইংরেজি ক্যালেন্ডারের কোন তারিখে পালিত হয়? &rarr; ১৪ ফেব্রুয়ারি</td></tr>
+<tr><td>banglish</td><td class="num">8</td><td>Transliterating romanized Bangla into Bangla script (not translating)</td><td class="bn">bhai, dam koto? &rarr; ভাই, দাম কত?</td></tr>
+<tr><td>bd-facts</td><td class="num">20</td><td>Everyday Bangladeshi knowledge: places, food, festivals</td><td class="bn">নাটোরের বিখ্যাত মিষ্টির নাম কী? &rarr; কাঁচাগোল্লা</td></tr>
+<tr><td>dialect</td><td class="num">7</td><td>Standard-Bangla meaning of Chittagonian, Sylheti and Noakhali words</td><td class="bn">সিলেটি আঞ্চলিক ভাষায় 'ফুরি' শব্দের প্রমিত বাংলা কী? &rarr; মেয়ে</td></tr>
+<tr><td>digits</td><td class="num">12</td><td>Converting between Bangla and ASCII digits</td><td class="bn">2026 সংখ্যাটি বাংলা অঙ্কে লেখো। &rarr; ২০২৬</td></tr>
+<tr><td>grammar</td><td class="num">10</td><td>Antonyms and <span class="bn">সন্ধি বিচ্ছেদ</span></td><td class="bn">'আয়' শব্দের বিপরীত শব্দ কী? &rarr; ব্যয়</td></tr>
+<tr><td>number-words</td><td class="num">24</td><td>Numbers in words, including the irregular forms from 11 to 99, and lakh/crore amounts</td><td class="bn">৮২ সংখ্যাটি বাংলায় কথায় লেখো। &rarr; বিরাশি</td></tr>
+<tr><td>proverbs</td><td class="num">10</td><td>Completing common proverbs</td><td class="bn">অতি লোভে ... &rarr; তাঁতি নষ্ট</td></tr>
+<tr><td>riddles</td><td class="num">3</td><td>Classic folk riddles (<span class="bn">ধাঁধা</span>)</td><td class="bn">বন থেকে বেরোল টিয়ে, সোনার টোপর মাথায় দিয়ে &rarr; আনারস</td></tr>
+<tr><td>taka-format</td><td class="num">10</td><td>Lakh/crore comma grouping in Bangla digits</td><td class="bn">1234567 &rarr; ১২,৩৪,৫৬৭</td></tr>
+<tr class="total"><td>Total</td><td class="num">119</td><td colspan="2"></td></tr>
+</tbody>
+</table>
+<p class="caption">Table 1. The ten categories of version 0.1. Prompts are shown shortened.</p>
+
+<h3>3.2&nbsp;&nbsp;Case format and review</h3>
+<p>Each category is one YAML file. A case has an <code>id</code>, a Bangla <code>prompt</code>, a canonical <code>answer</code>, an optional <code>accept</code> list of other correct spellings (Bangla often has more than one, e.g. <span class="bn">ষোলো / ষোল</span>, <span class="bn">লক্ষ / লাখ</span>), a match mode, an <code>author</code> and a <code>verified</code> flag. A validator checks the schema, unique ids and that every regex compiles, and it runs in continuous integration on every change. All 119 cases in version 0.1 were written and reviewed by the author, a native speaker. New contributions enter with <code>verified: false</code>, and they can be excluded with <code>--only-verified</code> until a second person has checked them.</p>
+
+<h3>3.3&nbsp;&nbsp;Scoring</h3>
+<p>Scoring is deterministic; no model is used as a judge. Both the response and the accepted answers are normalized first:</p>
+<ul>
+<li>Unicode NFC composition, so the two encodings of <span class="bn">য়</span> (one code point, or <span class="bn">য</span> + nukta) compare equal;</li>
+<li>zero-width joiners, non-joiners, soft hyphens and byte-order marks removed;</li>
+<li>whitespace collapsed, and surrounding punctuation and Markdown stripped, including the dari (<span class="bn">।</span>);</li>
+<li>for cases marked <code>fold_digits</code>, Bangla digits mapped to ASCII so that <span class="bn">১৬</span> and 16 compare equal;</li>
+<li>Latin text casefolded.</li>
+</ul>
+<p>Three match modes are available. <b>exact</b> (the default) requires the normalized response to equal one accepted answer. <b>contains</b> requires an accepted answer to appear inside the response, and is used where models often add a case ending or a short sentence around a correct one-word answer. <b>regex</b> is available for structured answers. In every mode the first non-empty line is also tried on its own, so a correct answer followed by a line of explanation is not penalized. API errors are recorded separately and count as wrong; a published run must have zero errors.</p>
+
+<h2>4&nbsp;&nbsp;Experimental setup</h2>
+<p>We evaluated two models available free of charge through OpenRouter on 29 November 2026: <code>baidu/ernie-5.5-flash-preview:free</code> and <code>nvidia/nemotron-3-ultra-550b-a55b:free</code>. Each model received the same system prompt asking for only the final answer, in English and Bangla, with no explanation or Markdown. The user message was the case prompt. Decoding used temperature 0. The cases were zero-shot and each case was asked once. Rate-limit responses (HTTP 429) were retried with the server's <code>Retry-After</code> delay. Both reported runs finished with zero API errors. We also tried two Gemma 4 endpoints, but both were rate-limited upstream for every request on that day, so no Gemma results are reported.</p>
+<div class="box"><b>A note on scoring rules.</b> After the first runs we noticed that some correct answers had been marked wrong because the model added a case ending (<span class="bn">পৌষ মাসে</span> for <span class="bn">পৌষ</span>), a short sentence (<span class="bn">বৈশাখ মাস ৩১ দিনের।</span>), or a common alternative spelling (<span class="bn">কতো</span>). Before the first public release we changed six cases to <code>contains</code> matching and added accepted spellings to three cases. This rescoring changed 8 verdicts, all from wrong to right (7 for ERNIE, 1 for Nemotron), and no other verdict. A test makes sure a wrong month (<span class="bn">মাঘ মাসে</span>) still fails. All numbers in this report use the released rules (package version 0.1.0).</div>
+
+<h2>5&nbsp;&nbsp;Results</h2>
+<table>
+<thead><tr><th>Category</th><th class="num">n</th><th class="num">ERNIE 5.5 Flash (preview)</th><th class="num">Nemotron 3 Ultra</th></tr></thead>
+<tbody>
+<tr><td>bangla-calendar</td><td class="num">15</td><td class="num">15 (100%)</td><td class="num">14 (93%)</td></tr>
+<tr><td>banglish</td><td class="num">8</td><td class="num">8 (100%)</td><td class="num">8 (100%)</td></tr>
+<tr><td>bd-facts</td><td class="num">20</td><td class="num">18 (90%)</td><td class="num">19 (95%)</td></tr>
+<tr><td>dialect</td><td class="num">7</td><td class="num">1 (14%)</td><td class="num">1 (14%)</td></tr>
+<tr><td>digits</td><td class="num">12</td><td class="num">12 (100%)</td><td class="num">11 (92%)</td></tr>
+<tr><td>grammar</td><td class="num">10</td><td class="num">9 (90%)</td><td class="num">10 (100%)</td></tr>
+<tr><td>number-words</td><td class="num">24</td><td class="num">17 (71%)</td><td class="num">13 (54%)</td></tr>
+<tr><td>proverbs</td><td class="num">10</td><td class="num">2 (20%)</td><td class="num">2 (20%)</td></tr>
+<tr><td>riddles</td><td class="num">3</td><td class="num">1 (33%)</td><td class="num">1 (33%)</td></tr>
+<tr><td>taka-format</td><td class="num">10</td><td class="num">10 (100%)</td><td class="num">10 (100%)</td></tr>
+<tr class="total"><td>Overall</td><td class="num">119</td><td class="num">93 (78.2%)</td><td class="num">89 (74.8%)</td></tr>
+</tbody>
+</table>
+<p class="caption">Table 2. Correct answers per category. One run per model, temperature 0, zero API errors.</p>
+<p>The two models are close overall (93 against 89 correct out of 119). With 119 cases a four-case gap is too small to rank them with confidence. The pattern across categories is clearer than the overall score. Both models are at or near 100% on mechanical tasks: digit conversion, lakh/crore formatting and Banglish transliteration. Both score 90% or higher on calendar facts, everyday Bangladeshi facts and grammar. They fall sharply on three kinds of culturally grounded knowledge: dialect words (1 of 7 each), proverbs (2 of 10 each) and riddles (1 of 3 each). 19 cases were failed by both models.</p>
+
+<h2>6&nbsp;&nbsp;Error analysis</h2>
+<h3>6.1&nbsp;&nbsp;Dialect: guessing from look-alike words</h3>
+<p>Each model failed six of the seven dialect cases, and five were failed by both. The wrong answers look like guesses from surface similarity to a standard-Bangla word. The Sylheti word <span class="bn">ফুরি</span> (girl) became <span class="bn">ফুল</span> (flower) for both models. The Sylheti word <span class="bn">বালা</span> (good) became <span class="bn">বালিকা</span> (girl) and <span class="bn">ছেলে</span> (boy). The Chittagonian word <span class="bn">গম</span> (good) became <span class="bn">গামছা</span> (towel), while the other model just repeated <span class="bn">গম</span>. Chittagonian <span class="bn">পোয়া</span> (boy) became <span class="bn">পোড়া</span> (burnt) and <span class="bn">পোতা</span>. The answers are confident and fluent, but they reveal no knowledge of the dialect.</p>
+
+<h3>6.2&nbsp;&nbsp;Proverbs: fluent, invented completions</h3>
+<p>Nine of ten proverbs were failed by at least one model, and seven by both. The failures are rarely blank. Models produce endings that sound like proverbs but are not the real ones: <span class="bn">অতি লোভে চোরা যায়</span> and <span class="bn">অতি লোভে তাতি হারায়</span> instead of <span class="bn">অতি লোভে তাঁতি নষ্ট</span>, <span class="bn">চোর পালালে বুদ্ধিমান</span> instead of <span class="bn">চোর পালালে বুদ্ধি বাড়ে</span>, and <span class="bn">বজ্র আঁটুনি বাঁধে</span> instead of <span class="bn">বজ্র আঁটুনি ফস্কা গেরো</span>. For a user who does not already know the proverb, these answers would be hard to recognize as wrong.</p>
+
+<h3>6.3&nbsp;&nbsp;Irregular number words</h3>
+<p>Bangla number words from 11 to 99 are largely irregular and have to be memorized. ERNIE scored 17 of 24 and Nemotron 13 of 24. Typical errors are near-misses in spelling (<span class="bn">তিপ্পন</span> for <span class="bn">তিপ্পান্ন</span>, 53; <span class="bn">সাতান্নো</span> for <span class="bn">সাতান্ন</span>, 57) or the word for a different number (<span class="bn">আটাশি</span>, 88, for 82; <span class="bn">পঞ্চান্ন</span>, 55, for 57 and for 59).</p>
+
+<h3>6.4&nbsp;&nbsp;Script mixing and Hindi interference</h3>
+<p>In 115 cases the expected answer is in Bangla script. We counted responses to these that contain letters from any other script. ERNIE produced none. Nemotron produced two: <span class="bn">বয়ासी</span> for 82, which ends in Devanagari and closely follows the Hindi word बयासी (82), and <span class="bn">ত</span>ettantrois for 73, which switches into Latin letters partway through the word. In an earlier Nemotron run with the same settings (temperature 0), which we discarded because two requests failed, the mixed responses were different ones: <span class="bn">ষোল</span>ह for 16 (Hindi सोलह), <span class="bn">বা</span>सी<span class="bn">র</span> for 82, and a Banglish transliteration ending in Cyrillic letters (<span class="bn">লাগ</span>ло). Only the case for 82 showed the error in both runs. Two points follow. First, at least for this model, number words seem to be partly drawn from Hindi, which is closely related. Second, an error rate measured from a single run at temperature 0 is not stable through a hosted API. We report this as an observation from two runs, not as a measured rate.</p>
+
+<h3>6.5&nbsp;&nbsp;Calendar and everyday facts</h3>
+<p>Nemotron answered that Pohela Falgun falls on 13 February (14 February in leap years). That was the date before Bangladesh revised its calendar in 2019. Since the revision, it is observed on 14 February every year. Both models missed <span class="bn">কাঁচাগোল্লা</span>, the sweet Natore is famous for. One answered <span class="bn">কাঁচা ঘি</span> and the other dropped the candrabindu (<span class="bn">কাচাগোল্লা</span>), which we count as a misspelling. ERNIE also misspelled <span class="bn">মেজবান</span>, the traditional Chittagong feast, as <span class="bn">মেহজান</span>.</p>
+
+<h2>7&nbsp;&nbsp;Limitations</h2>
+<ul>
+<li><b>Size.</b> 119 cases is enough to show strengths and weaknesses by category, but not to rank close models. Some categories (riddles, 3; dialect, 7) are too small to give a reliable per-category score.</li>
+<li><b>One author.</b> Every version 0.1 case was written and reviewed by the same person, so no inter-annotator agreement is available. Native speakers can disagree on dialect meanings and on preferred spellings. The review workflow for contributed cases is meant to address this over time.</li>
+<li><b>Two models, one run each.</b> Both are free-tier endpoints and one is a preview, so results may change as providers update their models. Section 6.4 shows that responses can change between runs even at temperature 0.</li>
+<li><b>Short-answer format.</b> The benchmark tests whether a model knows and states a fact, not long-form generation, conversation or reasoning.</li>
+<li><b>Scoring choices.</b> Exact matching with accepted spellings can still miss rare valid variants, and <code>contains</code> matching could in principle accept a response that names the right answer while asserting a different one. Every response is stored with the run, so such cases can be audited.</li>
+<li><b>Contamination.</b> The cases are public. Future models may be trained on them, and later results should be read with that in mind.</li>
+</ul>
+
+<h2>8&nbsp;&nbsp;Availability</h2>
+<p>Code, cases and results are released under the MIT license.</p>
+<ul>
+<li>Repository: <a href="https://github.com/hossainbuilds/bangla-ai-eval">github.com/hossainbuilds/bangla-ai-eval</a></li>
+<li>Python package: <code>pip install bangla-ai-eval</code> (<a href="https://pypi.org/project/bangla-ai-eval/">pypi.org/project/bangla-ai-eval</a>), version 0.1.0</li>
+<li>Dataset: <a href="https://huggingface.co/datasets/Hossainbd/bangla-ai-eval">huggingface.co/datasets/Hossainbd/bangla-ai-eval</a></li>
+</ul>
+<p>To reproduce a run against any OpenAI-compatible endpoint:</p>
+<p><code>bangla-eval run --provider openai --base-url &lt;endpoint&gt; --model &lt;model-id&gt;</code></p>
+<p>Each run writes a JSON file containing every prompt, response, expected answer and verdict.</p>
+
+<h2>References</h2>
+<ol class="refs">
+<li>A. Bhattacharjee, T. Hasan, W. U. Ahmad, et al. BanglaBERT: Language Model Pretraining and Benchmarks for Low-Resource Language Understanding Evaluation in Bangla. arXiv:2101.00204, 2021.</li>
+<li>M. Kabir, M. S. Islam, M. T. R. Laskar, et al. BenLLMEval: A Comprehensive Evaluation into the Potentials and Pitfalls of Large Language Models on Bengali NLP. arXiv:2309.13173, 2023.</li>
+<li>S. K. Nahin, R. N. Nandi, S. Sarker, et al. TituLLMs: A Family of Bangla LLMs with Comprehensive Benchmarking. arXiv:2502.11187, 2025.</li>
+<li>T. A. Sijan, S. M. G. Rifat, P. C. Partha, et al. BanglaSocialBench: A Benchmark for Evaluating Sociopragmatic and Cultural Alignment of LLMs in Bangladeshi Social Interaction. arXiv:2603.15949, 2026.</li>
+<li>N. L. Sayeedi, M. F. A. Sayeedi, S. R. Dipta, et al. Many Dialects, Many Languages, One Cultural Lens: Evaluating Multilingual VLMs for Bengali Culture Understanding Across Historically Linked Languages and Regional Dialects (BanglaVerse). arXiv:2603.21165, 2026.</li>
+<li>F. T. J. Faria, M. B. Moin, A. A. Wase, et al. Vashantor: A Large-scale Multilingual Benchmark Dataset for Automated Translation of Bangla Regional Dialects to Bangla Language. arXiv:2311.11142, 2023.</li>
+<li>EleutherAI. lm-evaluation-harness. github.com/EleutherAI/lm-evaluation-harness (Bangla tasks under <code>lm_eval/tasks/bangla</code>).</li>
+</ol>
+
+</body>
+</html>

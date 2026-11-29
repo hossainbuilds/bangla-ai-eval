@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use bangla-ai-eval, please cite the technical report."
+title: "bangla-ai-eval"
+abstract: "An open benchmark of everyday Bangla tasks for large language models: 119 native, short-answer test cases in ten categories, with a deterministic scorer."
+authors:
+  - family-names: Hossain
+    given-names: Mohammed
+    affiliation: Independent researcher
+version: 0.1.0
+date-released: 2026-11-29
+license: MIT
+repository-code: "https://github.com/hossainbuilds/bangla-ai-eval"
+keywords:
+  - Bangla
+  - Bengali
+  - benchmark
+  - LLM evaluation
+preferred-citation:
+  type: report
+  title: "bangla-ai-eval: A Small, Open Benchmark of Everyday Bangla Tasks for Large Language Models (Technical report v0.1)"
+  authors:
+    - family-names: Hossain
+      given-names: Mohammed
+      affiliation: Independent researcher
+  year: 2026
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.24653100
+  url: "https://doi.org/10.5281/zenodo.24653100"

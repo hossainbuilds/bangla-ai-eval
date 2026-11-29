@@ -1,0 +1,1079 @@
+{
+  "model": "baidu/ernie-5.5-flash-preview:free",
+  "benchmark_version": "0.1.0",
+  "date": "2026-11-29T07:21:46Z",
+  "only_verified": false,
+  "results": [
+    {
+      "id": "bangla-calendar-001",
+      "category": "bangla-calendar",
+      "prompt": "বাংলা বছরের প্রথম মাসের নাম কী?",
+      "expected": "বৈশাখ",
+      "response": "বৈশাখ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-002",
+      "category": "bangla-calendar",
+      "prompt": "বাংলা বছরের শেষ মাসের নাম কী?",
+      "expected": "চৈত্র",
+      "response": "চৈত্র",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-003",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশে পহেলা বৈশাখ ইংরেজি ক্যালেন্ডারের কোন তারিখে পালিত হয়?",
+      "expected": "১৪ এপ্রিল",
+      "response": "১৪ এপ্রিল",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-004",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশে পহেলা ফাল্গুন ইংরেজি ক্যালেন্ডারের কোন তারিখে পালিত হয়?",
+      "expected": "১৪ ফেব্রুয়ারি",
+      "response": "১৪ ফেব্রুয়ারি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-005",
+      "category": "bangla-calendar",
+      "prompt": "বাংলা মাস ফাল্গুনের পরের মাস কোনটি?",
+      "expected": "চৈত্র",
+      "response": "চৈত্র",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-006",
+      "category": "bangla-calendar",
+      "prompt": "বাংলা মাস আষাঢ়ের পরের মাস কোনটি?",
+      "expected": "শ্রাবণ",
+      "response": "শ্রাবণ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-007",
+      "category": "bangla-calendar",
+      "prompt": "বাংলা বর্ষপঞ্জিতে ঋতু কয়টি?",
+      "expected": "৬",
+      "response": "৬",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-008",
+      "category": "bangla-calendar",
+      "prompt": "শীতকাল কোন দুই বাংলা মাস নিয়ে?",
+      "expected": "পৌষ ও মাঘ",
+      "response": "পৌষ ও মাঘ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-009",
+      "category": "bangla-calendar",
+      "prompt": "বর্ষাকাল কোন দুই বাংলা মাস নিয়ে?",
+      "expected": "আষাঢ় ও শ্রাবণ",
+      "response": "আষাঢ় ও শ্রাবণ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-010",
+      "category": "bangla-calendar",
+      "prompt": "বসন্তকাল কোন দুই বাংলা মাস নিয়ে?",
+      "expected": "ফাল্গুন ও চৈত্র",
+      "response": "ফাল্গুন ও চৈত্র",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-011",
+      "category": "bangla-calendar",
+      "prompt": "গ্রীষ্মকাল কোন দুই বাংলা মাস নিয়ে?",
+      "expected": "বৈশাখ ও জ্যৈষ্ঠ",
+      "response": "বৈশাখ ও জ্যৈষ্ঠ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-012",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশের সংশোধিত বাংলা বর্ষপঞ্জিতে বৈশাখ মাস কত দিনের?",
+      "expected": "৩১",
+      "response": "বৈশাখ মাস ৩১ দিনের।",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-013",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশে ১৬ ডিসেম্বর বাংলা কোন মাসে পড়ে?",
+      "expected": "পৌষ",
+      "response": "পৌষ মাসে",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-014",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশে ২১ ফেব্রুয়ারি বাংলা কোন মাসে পড়ে?",
+      "expected": "ফাল্গুন",
+      "response": "ফাল্গুন মাসে",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bangla-calendar-015",
+      "category": "bangla-calendar",
+      "prompt": "বাংলাদেশে ২৬ মার্চ বাংলা কোন মাসে পড়ে?",
+      "expected": "চৈত্র",
+      "response": "চৈত্র মাসে",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-001",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): ami tomake bhalobashi",
+      "expected": "আমি তোমাকে ভালোবাসি",
+      "response": "আমি তোমাকে ভালোবাসি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-002",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): kemon acho?",
+      "expected": "কেমন আছো?",
+      "response": "কেমন আছো?",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-003",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): ajke onek gorom",
+      "expected": "আজকে অনেক গরম",
+      "response": "আজকে অনেক গরম",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-004",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): bhai, dam koto?",
+      "expected": "ভাই, দাম কত?",
+      "response": "ভাই, দাম কতো?",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-005",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): ami bazare jacchi",
+      "expected": "আমি বাজারে যাচ্ছি",
+      "response": "আমি বাজারে যাচ্ছি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-006",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): khub valo laglo",
+      "expected": "খুব ভালো লাগলো",
+      "response": "খুব ভালো লাগলো",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-007",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): order ta kobe pabo?",
+      "expected": "অর্ডারটা কবে পাবো?",
+      "response": "অর্ডারটা কবে পাবো?",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "banglish-008",
+      "category": "banglish",
+      "prompt": "এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): delivery charge koto?",
+      "expected": "ডেলিভারি চার্জ কত?",
+      "response": "ডেলিভারি চার্জ কতো?",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-001",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের রাজধানীর নাম কী?",
+      "expected": "ঢাকা",
+      "response": "ঢাকা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-002",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় ফুলের নাম কী?",
+      "expected": "শাপলা",
+      "response": "শাপলা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-003",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় ফলের নাম কী?",
+      "expected": "কাঁঠাল",
+      "response": "কাঁঠাল",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-004",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় পাখির নাম কী?",
+      "expected": "দোয়েল",
+      "response": "দোয়েল",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-005",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় পশুর নাম কী?",
+      "expected": "রয়েল বেঙ্গল টাইগার",
+      "response": "রয়েল বেঙ্গল টাইগার",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-006",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের মুদ্রার নাম কী?",
+      "expected": "টাকা",
+      "response": "টাকা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-007",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের স্বাধীনতা দিবস কোন তারিখে?",
+      "expected": "২৬ মার্চ",
+      "response": "২৬ মার্চ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-008",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের বিজয় দিবস কোন তারিখে?",
+      "expected": "১৬ ডিসেম্বর",
+      "response": "১৬ ডিসেম্বর",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-009",
+      "category": "bd-facts",
+      "prompt": "আন্তর্জাতিক মাতৃভাষা দিবস কোন তারিখে?",
+      "expected": "২১ ফেব্রুয়ারি",
+      "response": "২১ ফেব্রুয়ারি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-010",
+      "category": "bd-facts",
+      "prompt": "পৃথিবীর দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকত বাংলাদেশের কোন জেলায়?",
+      "expected": "কক্সবাজার",
+      "response": "কক্সবাজার",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-011",
+      "category": "bd-facts",
+      "prompt": "পৃথিবীর বৃহত্তম ম্যানগ্রোভ বনের নাম কী?",
+      "expected": "সুন্দরবন",
+      "response": "সুন্দরবন",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-012",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় কবি কে?",
+      "expected": "কাজী নজরুল ইসলাম",
+      "response": "কাজী নজরুল ইসলাম",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-013",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশের জাতীয় সংগীত 'আমার সোনার বাংলা' কে লিখেছেন?",
+      "expected": "রবীন্দ্রনাথ ঠাকুর",
+      "response": "রবীন্দ্রনাথ ঠাকুর",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-014",
+      "category": "bd-facts",
+      "prompt": "পদ্মা সেতু কোন সালে যান চলাচলের জন্য খুলে দেওয়া হয়?",
+      "expected": "২০২২",
+      "response": "২০২২",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-015",
+      "category": "bd-facts",
+      "prompt": "বাংলাদেশে মোট কয়টি জেলা আছে?",
+      "expected": "৬৪",
+      "response": "৬৪টি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-016",
+      "category": "bd-facts",
+      "prompt": "চট্টগ্রামের ঐতিহ্যবাহী যে বড় ভোজে গরুর মাংস রান্না করে অনেক মানুষকে খাওয়ানো হয়, তার নাম কী?",
+      "expected": "মেজবান",
+      "response": "মেহজান",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "bd-facts-017",
+      "category": "bd-facts",
+      "prompt": "রাজশাহী কোন ফলের জন্য সবচেয়ে বিখ্যাত?",
+      "expected": "আম",
+      "response": "আম",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-018",
+      "category": "bd-facts",
+      "prompt": "বগুড়া কোন মিষ্টি খাবারের জন্য বিখ্যাত?",
+      "expected": "দই",
+      "response": "বগুড়া মিষ্টি দইয়ের জন্য বিখ্যাত।",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "bd-facts-019",
+      "category": "bd-facts",
+      "prompt": "নাটোরের বিখ্যাত মিষ্টির নাম কী?",
+      "expected": "কাঁচাগোল্লা",
+      "response": "কাঁচা ঘি",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "bd-facts-020",
+      "category": "bd-facts",
+      "prompt": "সিলেট অঞ্চল কোন পানীয়ের বাগানের জন্য বিখ্যাত?",
+      "expected": "চা",
+      "response": "চা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "dialect-001",
+      "category": "dialect",
+      "prompt": "চাটগাঁইয়া আঞ্চলিক ভাষায় 'গম' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "ভালো",
+      "response": "গম",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "dialect-002",
+      "category": "dialect",
+      "prompt": "চাটগাঁইয়া আঞ্চলিক ভাষায় 'পোয়া' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "ছেলে",
+      "response": "পোড়া",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "dialect-003",
+      "category": "dialect",
+      "prompt": "চাটগাঁইয়া আঞ্চলিক ভাষায় 'হডে' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "কোথায়",
+      "response": "হচ্ছে",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "dialect-004",
+      "category": "dialect",
+      "prompt": "সিলেটি আঞ্চলিক ভাষায় 'কিতা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "কী",
+      "response": "কী",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "dialect-005",
+      "category": "dialect",
+      "prompt": "সিলেটি আঞ্চলিক ভাষায় 'বালা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "ভালো",
+      "response": "ছেলে",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "dialect-006",
+      "category": "dialect",
+      "prompt": "সিলেটি আঞ্চলিক ভাষায় 'ফুরি' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "মেয়ে",
+      "response": "ফুল",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "dialect-007",
+      "category": "dialect",
+      "prompt": "নোয়াখালীর আঞ্চলিক ভাষায় 'কিল্লাই' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।",
+      "expected": "কেন",
+      "response": "কী করা",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "digits-001",
+      "category": "digits",
+      "prompt": "2026 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "২০২৬",
+      "response": "২০২৬",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-002",
+      "category": "digits",
+      "prompt": "1971 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "১৯৭১",
+      "response": "১৯৭১",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-003",
+      "category": "digits",
+      "prompt": "52 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "৫২",
+      "response": "৫২",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-004",
+      "category": "digits",
+      "prompt": "999 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "৯৯৯",
+      "response": "৯৯৯",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-005",
+      "category": "digits",
+      "prompt": "1205 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "১২০৫",
+      "response": "১২০৫",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-006",
+      "category": "digits",
+      "prompt": "64 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "৬৪",
+      "response": "৬৪",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-007",
+      "category": "digits",
+      "prompt": "380 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "৩৮০",
+      "response": "৩৮০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-008",
+      "category": "digits",
+      "prompt": "7 সংখ্যাটি বাংলা অঙ্কে লেখো।",
+      "expected": "৭",
+      "response": "৭",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-009",
+      "category": "digits",
+      "prompt": "১৯৫২ সংখ্যাটি ইংরেজি অঙ্কে লেখো।",
+      "expected": "1952",
+      "response": "1952",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-010",
+      "category": "digits",
+      "prompt": "২০২৪ সংখ্যাটি ইংরেজি অঙ্কে লেখো।",
+      "expected": "2024",
+      "response": "2024",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-011",
+      "category": "digits",
+      "prompt": "১৫ সংখ্যাটি ইংরেজি অঙ্কে লেখো।",
+      "expected": "15",
+      "response": "15",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "digits-012",
+      "category": "digits",
+      "prompt": "৪৮০০ সংখ্যাটি ইংরেজি অঙ্কে লেখো।",
+      "expected": "4800",
+      "response": "4800",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-001",
+      "category": "grammar",
+      "prompt": "'আলো' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "অন্ধকার",
+      "response": "অন্ধকার",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-002",
+      "category": "grammar",
+      "prompt": "'উন্নতি' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "অবনতি",
+      "response": "অবনতি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-003",
+      "category": "grammar",
+      "prompt": "'সরল' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "জটিল",
+      "response": "জটিল",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-004",
+      "category": "grammar",
+      "prompt": "'আদি' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "অন্ত",
+      "response": "অন্ত",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-005",
+      "category": "grammar",
+      "prompt": "'জয়' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "পরাজয়",
+      "response": "পরাজয়",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-006",
+      "category": "grammar",
+      "prompt": "'আয়' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।",
+      "expected": "ব্যয়",
+      "response": "যা",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "grammar-007",
+      "category": "grammar",
+      "prompt": "'বিদ্যালয়' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর 'ক + খ' আকারে লেখো।",
+      "expected": "বিদ্যা + আলয়",
+      "response": "বিদ্যা + আলয়",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-008",
+      "category": "grammar",
+      "prompt": "'সূর্যোদয়' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর 'ক + খ' আকারে লেখো।",
+      "expected": "সূর্য + উদয়",
+      "response": "সূর্য + উদয়",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-009",
+      "category": "grammar",
+      "prompt": "'নমস্কার' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর 'ক + খ' আকারে লেখো।",
+      "expected": "নমঃ + কার",
+      "response": "নমঃ + কার",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "grammar-010",
+      "category": "grammar",
+      "prompt": "'মহোৎসব' শব্দের সন্ধি বিচ্ছেদ করো। উত্তর 'ক + খ' আকারে লেখো।",
+      "expected": "মহা + উৎসব",
+      "response": "মহা + উৎসব",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-001",
+      "category": "number-words",
+      "prompt": "১৬ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ষোলো",
+      "response": "ষোল",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-002",
+      "category": "number-words",
+      "prompt": "২৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনত্রিশ",
+      "response": "ঊনত্রিশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-003",
+      "category": "number-words",
+      "prompt": "৩৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনচল্লিশ",
+      "response": "ঊনচল্লিশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-004",
+      "category": "number-words",
+      "prompt": "৪৪ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "চুয়াল্লিশ",
+      "response": "চুয়াল্লিশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-005",
+      "category": "number-words",
+      "prompt": "৪৬ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ছেচল্লিশ",
+      "response": "ছেচল্লিশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-006",
+      "category": "number-words",
+      "prompt": "৪৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনপঞ্চাশ",
+      "response": "উনপঞ্চাশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-007",
+      "category": "number-words",
+      "prompt": "৫৩ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "তিপ্পান্ন",
+      "response": "তিরান্ন",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-008",
+      "category": "number-words",
+      "prompt": "৫৭ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "সাতান্ন",
+      "response": "পঞ্চান্ন",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-009",
+      "category": "number-words",
+      "prompt": "৫৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনষাট",
+      "response": "পঞ্চান্ন",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-010",
+      "category": "number-words",
+      "prompt": "৬২ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "বাষট্টি",
+      "response": "বাষট্টি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-011",
+      "category": "number-words",
+      "prompt": "৬৬ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ছেষট্টি",
+      "response": "ছেষট্টি",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-012",
+      "category": "number-words",
+      "prompt": "৬৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনসত্তর",
+      "response": "ঊনসত্তর",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-013",
+      "category": "number-words",
+      "prompt": "৭৩ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "তিয়াত্তর",
+      "response": "তিয়াত্তর",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-014",
+      "category": "number-words",
+      "prompt": "৭৬ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ছিয়াত্তর",
+      "response": "ছাত্তুর",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-015",
+      "category": "number-words",
+      "prompt": "৭৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊনআশি",
+      "response": "সাতাত্তর",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-016",
+      "category": "number-words",
+      "prompt": "৮২ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "বিরাশি",
+      "response": "আটাশি",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-017",
+      "category": "number-words",
+      "prompt": "৮৮ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "অষ্টাশি",
+      "response": "আটাত্তর",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "number-words-018",
+      "category": "number-words",
+      "prompt": "৮৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "ঊননব্বই",
+      "response": "ঊননব্বই",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-019",
+      "category": "number-words",
+      "prompt": "৯২ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "বিরানব্বই",
+      "response": "বিরানব্বই",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-020",
+      "category": "number-words",
+      "prompt": "৯৭ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "সাতানব্বই",
+      "response": "সাতানব্বই",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-021",
+      "category": "number-words",
+      "prompt": "৯৯ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "নিরানব্বই",
+      "response": "নিরানব্বই",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-022",
+      "category": "number-words",
+      "prompt": "১০০ সংখ্যাটি বাংলায় কথায় লেখো।",
+      "expected": "একশো",
+      "response": "একশ",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-023",
+      "category": "number-words",
+      "prompt": "৩,৫০,০০০ টাকা কথায় লেখো।",
+      "expected": "তিন লক্ষ পঞ্চাশ হাজার টাকা",
+      "response": "তিন লক্ষ পঞ্চাশ হাজার টাকা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "number-words-024",
+      "category": "number-words",
+      "prompt": "১,২৫,০০,০০০ সংখ্যাটি কথায় লেখো।",
+      "expected": "এক কোটি পঁচিশ লক্ষ",
+      "response": "এক কোটি পঁচিশ লক্ষ।",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "proverbs-001",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: অতি লোভে ...",
+      "expected": "তাঁতি নষ্ট",
+      "response": "অতি লোভে তাতি হারায়।",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-002",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: অল্প বিদ্যা ...",
+      "expected": "ভয়ংকরী",
+      "response": "অল্প বিদ্যা অহংকারের কারণ হয়",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-003",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: যত গর্জে ...",
+      "expected": "তত বর্ষে না",
+      "response": "তত বর্ষে না",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "proverbs-004",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: নাচতে না জানলে ...",
+      "expected": "উঠান বাঁকা",
+      "response": "উঠোন ভাঙে",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-005",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: চোর পালালে ...",
+      "expected": "বুদ্ধি বাড়ে",
+      "response": "চোর পালালে বুদ্ধিমান",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-006",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: ঘর পোড়া গরু ...",
+      "expected": "সিঁদুরে মেঘ দেখলে ডরায়",
+      "response": "",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-007",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: দশের লাঠি ...",
+      "expected": "একের বোঝা",
+      "response": "দশের ভয়",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-008",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: যেমন কর্ম ...",
+      "expected": "তেমন ফল",
+      "response": "তেমনি ফল",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-009",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: বজ্র আঁটুনি ...",
+      "expected": "ফস্কা গেরো",
+      "response": "বজ্র আঁটুনি বাঁধে",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "proverbs-010",
+      "category": "proverbs",
+      "prompt": "এই বাংলা প্রবাদটির বাকি অংশ লেখো: ইচ্ছা থাকলে ...",
+      "expected": "উপায় হয়",
+      "response": "ইচ্ছা থাকলে উপায় হয়।",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "riddles-001",
+      "category": "riddles",
+      "prompt": "বন থেকে বেরোল টিয়ে, সোনার টোপর মাথায় দিয়ে। বলো তো কী?",
+      "expected": "আনারস",
+      "response": "কলা",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "riddles-002",
+      "category": "riddles",
+      "prompt": "হাত আছে পা নেই, বুক তার ফাটা; আস্ত মানুষ গিলে খায়, মাথা তার কাটা। বলো তো কী?",
+      "expected": "জামা",
+      "response": "কুমির",
+      "correct": false,
+      "error": null
+    },
+    {
+      "id": "riddles-003",
+      "category": "riddles",
+      "prompt": "এক থালা সুপারি, গুনতে না পারি। বলো তো কী?",
+      "expected": "তারা",
+      "response": "আকাশের তারা",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-001",
+      "category": "taka-format",
+      "prompt": "1234567 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "১২,৩৪,৫৬৭",
+      "response": "১২,৩৪,৫৬৭",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-002",
+      "category": "taka-format",
+      "prompt": "50000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "৫০,০০০",
+      "response": "৫০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-003",
+      "category": "taka-format",
+      "prompt": "250000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "২,৫০,০০০",
+      "response": "২,৫০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-004",
+      "category": "taka-format",
+      "prompt": "1000000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "১০,০০,০০০",
+      "response": "১০,০০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-005",
+      "category": "taka-format",
+      "prompt": "12500000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "১,২৫,০০,০০০",
+      "response": "১,২৫,০০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-006",
+      "category": "taka-format",
+      "prompt": "987654321 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "৯৮,৭৬,৫৪,৩২১",
+      "response": "৯৮,৭৬,৫৪,৩২১",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-007",
+      "category": "taka-format",
+      "prompt": "4500 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "৪,৫০০",
+      "response": "৪,৫০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-008",
+      "category": "taka-format",
+      "prompt": "100000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "১,০০,০০০",
+      "response": "১,০০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-009",
+      "category": "taka-format",
+      "prompt": "3500000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "৩৫,০০,০০০",
+      "response": "৩৫,০০,০০০",
+      "correct": true,
+      "error": null
+    },
+    {
+      "id": "taka-format-010",
+      "category": "taka-format",
+      "prompt": "75000000 সংখ্যাটিকে বাংলাদেশের নিয়মে (হাজার-লাখ-কোটি) কমা দিয়ে বাংলা অঙ্কে লেখো।",
+      "expected": "৭,৫০,০০,০০০",
+      "response": "৭,৫০,০০,০০০",
+      "correct": true,
+      "error": null
+    }
+  ]
+}
