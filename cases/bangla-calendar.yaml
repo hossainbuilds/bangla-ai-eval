@@ -88,20 +88,24 @@ cases:
   - একত্রিশ
   - একত্রিশ দিন
   fold_digits: true
+  match: contains
   author: hossainbuilds
   verified: true
 - id: bangla-calendar-013
   prompt: বাংলাদেশে ১৬ ডিসেম্বর বাংলা কোন মাসে পড়ে?
   answer: পৌষ
+  match: contains
   author: hossainbuilds
   verified: true
 - id: bangla-calendar-014
   prompt: বাংলাদেশে ২১ ফেব্রুয়ারি বাংলা কোন মাসে পড়ে?
   answer: ফাল্গুন
+  match: contains
   author: hossainbuilds
   verified: true
 - id: bangla-calendar-015
   prompt: বাংলাদেশে ২৬ মার্চ বাংলা কোন মাসে পড়ে?
   answer: চৈত্র
+  match: contains
   author: hossainbuilds
   verified: true

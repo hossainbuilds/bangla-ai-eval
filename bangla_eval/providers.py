@@ -29,23 +29,39 @@ class ProviderError(RuntimeError):
     pass
 
 
-def _post_json(url: str, payload: dict, headers: dict, timeout: float = 60.0, retries: int = 3) -> dict:
+RETRY_CODES = (429, 500, 502, 503, 529)
+
+
+def _retry_wait(attempt: int, retry_after: str | None) -> float:
+    """Seconds to wait before the next try: the server's Retry-After if given, else exponential."""
+    if retry_after:
+        try:
+            return min(120.0, max(0.0, float(retry_after)))
+        except ValueError:
+            pass
+    return min(60.0, 2.0 ** (attempt + 1))
+
+
+def _post_json(url: str, payload: dict, headers: dict, timeout: float = 60.0, retries: int = 6) -> dict:
     body = json.dumps(payload).encode("utf-8")
     last: Exception | None = None
     for attempt in range(retries):
         req = urllib.request.Request(url, data=body, method="POST",
                                      headers={"Content-Type": "application/json", **headers})
+        retry_after = None
         try:
             with urllib.request.urlopen(req, timeout=timeout) as resp:
                 return json.loads(resp.read().decode("utf-8"))
         except urllib.error.HTTPError as exc:
             detail = exc.read().decode("utf-8", "replace")[:300]
             last = ProviderError(f"HTTP {exc.code}: {detail}")
-            if exc.code not in (429, 500, 502, 503, 529):
+            if exc.code not in RETRY_CODES:
                 break
+            retry_after = exc.headers.get("Retry-After") if exc.headers else None
         except (urllib.error.URLError, TimeoutError) as exc:
             last = ProviderError(str(exc))
-        time.sleep(2 ** attempt)
+        if attempt < retries - 1:
+            time.sleep(_retry_wait(attempt, retry_after))
     raise last or ProviderError("request failed")
 
 

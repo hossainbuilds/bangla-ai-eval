@@ -26,6 +26,8 @@ cases:
   answer: ভাই, দাম কত?
   accept:
   - ভাই দাম কত?
+  - ভাই, দাম কতো?
+  - ভাই দাম কতো?
   author: hossainbuilds
   verified: true
 - id: banglish-005
@@ -53,5 +55,7 @@ cases:
 - id: banglish-008
   prompt: 'এই বাংলিশ লেখাটি বাংলা হরফে লেখো (অনুবাদ নয়): delivery charge koto?'
   answer: ডেলিভারি চার্জ কত?
+  accept:
+  - ডেলিভারি চার্জ কতো?
   author: hossainbuilds
   verified: true

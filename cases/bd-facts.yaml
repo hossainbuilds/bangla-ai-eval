@@ -65,6 +65,7 @@ cases:
 - id: bd-facts-010
   prompt: পৃথিবীর দীর্ঘতম প্রাকৃতিক সমুদ্রসৈকত বাংলাদেশের কোন জেলায়?
   answer: কক্সবাজার
+  match: contains
   author: hossainbuilds
   verified: true
 - id: bd-facts-011
@@ -118,6 +119,7 @@ cases:
   accept:
   - মিষ্টি দই
   - বগুড়ার দই
+  match: contains
   author: hossainbuilds
   verified: true
 - id: bd-facts-019

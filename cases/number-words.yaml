@@ -154,6 +154,8 @@ cases:
   answer: তিন লক্ষ পঞ্চাশ হাজার টাকা
   accept:
   - তিন লাখ পঞ্চাশ হাজার টাকা
+  - তিন লক্ষ পঞ্চাশ হাজার
+  - তিন লাখ পঞ্চাশ হাজার
   author: hossainbuilds
   verified: true
 - id: number-words-024

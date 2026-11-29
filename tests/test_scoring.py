@@ -58,3 +58,25 @@ def test_regex_mode():
 
 def test_empty_response_is_wrong():
     assert not is_correct({"answer": "ঢাকা"}, "")
+
+
+def test_retry_wait_uses_retry_after_then_backoff():
+    from bangla_eval.providers import _retry_wait
+
+    assert _retry_wait(0, "7") == 7.0
+    assert _retry_wait(0, "9999") == 120.0
+    assert _retry_wait(0, "Wed, 21 Oct 2015 07:28:00 GMT") == 2.0
+    assert [_retry_wait(a, None) for a in range(6)] == [2.0, 4.0, 8.0, 16.0, 32.0, 60.0]
+
+
+def test_real_cases_accept_correct_answers_with_extra_words():
+    """Correct answers that only add a case ending or a short sentence must score as correct."""
+    from bangla_eval.cases import load_all
+    cases = {c["id"]: c for f in load_all() for c in f.cases}
+    assert is_correct(cases["bangla-calendar-013"], "পৌষ মাসে")
+    assert is_correct(cases["bangla-calendar-012"], "বৈশাখ মাস ৩১ দিনের।")
+    assert is_correct(cases["bd-facts-018"], "বগুড়া মিষ্টি দইয়ের জন্য বিখ্যাত।")
+    assert is_correct(cases["banglish-004"], "ভাই, দাম কতো?")
+    assert is_correct(cases["number-words-023"], "তিন লাখ পঞ্চাশ হাজার")
+    # A wrong month must still fail.
+    assert not is_correct(cases["bangla-calendar-013"], "মাঘ মাসে")
