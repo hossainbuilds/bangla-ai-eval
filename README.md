@@ -67,7 +67,7 @@ Against a real model (API keys come from environment variables only):
 export ANTHROPIC_API_KEY=...
 bangla-eval run --provider anthropic --model <model-id>
 
-# Anything OpenAI-compatible: OpenAI, Gemini, OpenRouter, Ollama, LM Studio
+# Anything OpenAI-compatible: OpenAI, xAI (Grok), Gemini, OpenRouter, Ollama, LM Studio
 export OPENAI_API_KEY=...
 bangla-eval run --provider openai --model <model-id> --base-url <endpoint>
 
