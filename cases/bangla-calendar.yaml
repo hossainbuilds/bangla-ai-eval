@@ -109,3 +109,38 @@ cases:
   match: contains
   author: hossainbuilds
   verified: true
+
+- id: bangla-calendar-016
+  prompt: নবান্ন উৎসব বাংলা কোন মাসে পালিত হয়?
+  answer: অগ্রহায়ণ
+  accept:
+  - অগ্রহায়ণ
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-017
+  prompt: পৌষ সংক্রান্তি বাংলা কোন মাসে পালিত হয়?
+  answer: পৌষ
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-018
+  prompt: দোলযাত্রা উৎসব বাংলা কোন মাসে পালিত হয়?
+  answer: ফাল্গুন
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-019
+  prompt: চড়ক পূজা কোন বাংলা মাসে অনুষ্ঠিত হয়?
+  answer: চৈত্র
+  match: contains
+  author: hossainbuilds
+  verified: false
+- id: bangla-calendar-020
+  prompt: রথযাত্রা কোন বাংলা মাসে পালিত হয়?
+  answer: আষাঢ়
+  accept:
+  - আষাঢ়
+  match: contains
+  author: hossainbuilds
+  verified: false
