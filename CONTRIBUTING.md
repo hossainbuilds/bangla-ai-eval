@@ -53,6 +53,35 @@ python -m bangla_eval validate
 python -m pytest -q
 ```
 
+### 5-Minute PR Checklist (Non-Coders & Developers)
+
+Before clicking **Create pull request**, confirm:
+- [ ] **Exact file & ID match:** File name in `cases/<category>.yaml` matches `category:` at the top of the file, and every `id:` uses `<category>-<3-digit-number>` (e.g. `dialect-008`, `riddles-004`).
+- [ ] **Required fields present:** Every entry has `id`, `prompt`, `answer` (or `pattern` when `match: regex`), `author` (your GitHub username), and `verified: false`.
+- [ ] **Accepted spelling variants included:** Common valid Bangla spellings (e.g. `ভালো` / `ভাল`, `ষোলো` / `ষোল`) are listed under `accept:`.
+- [ ] **No duplicate IDs or prompts:** Checked against existing entries in the same file.
+- [ ] **Validated locally (optional for browser PRs; CI runs this automatically):**
+  ```bash
+  pip install PyYAML pytest
+  python -m bangla_eval validate
+  python -m pytest -q
+  ```
+
+### New Category File Schema (`cases/<new-category>.yaml`)
+
+```yaml
+category: everyday-units
+title: Everyday Bangladeshi Units (দৈনন্দিন পরিমাপ)
+description: Common local land, weight, and counting units used across Bangladesh.
+cases:
+- id: everyday-units-001
+  prompt: ১ বিঘা সমান কত কাঠা? শুধু সংখ্যা লেখো।
+  answer: ২০
+  fold_digits: true
+  author: your-github-username
+  verified: false
+```
+
 ### Case fields
 | Field | Required | Meaning |
 |---|---|---|
