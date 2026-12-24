@@ -132,3 +132,40 @@ cases:
   answer: চা
   author: hossainbuilds
   verified: true
+- id: bd-facts-021
+  prompt: বাংলাদেশের রাজধানী ঢাকা কোন নদীর তীরে অবস্থিত?
+  answer: বুড়িগঙ্গা
+  accept:
+  - বুড়িগঙ্গা নদী
+  author: flaviomartil
+  verified: false
+- id: bd-facts-022
+  prompt: বাংলাদেশে গঙ্গা নদী কোন নামে পরিচিত?
+  answer: পদ্মা
+  accept:
+  - পদ্মা নদী
+  author: flaviomartil
+  verified: false
+- id: bd-facts-023
+  prompt: বাংলাদেশে ব্রহ্মপুত্র নদী কোন নামে পরিচিত?
+  answer: যমুনা
+  accept:
+  - যমুনা নদী
+  author: flaviomartil
+  verified: false
+- id: bd-facts-024
+  prompt: কাপ্তাই বাঁধ কোন নদীর ওপর নির্মিত?
+  answer: কর্ণফুলী
+  accept:
+  - কর্ণফুলী নদী
+  - কর্ণফুলি
+  - কর্ণফুলি নদী
+  author: flaviomartil
+  verified: false
+- id: bd-facts-025
+  prompt: সিলেট শহর কোন নদীর তীরে অবস্থিত?
+  answer: সুরমা
+  accept:
+  - সুরমা নদী
+  author: flaviomartil
+  verified: false
