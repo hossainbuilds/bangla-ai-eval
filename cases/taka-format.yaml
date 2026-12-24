@@ -52,3 +52,83 @@ cases:
   answer: ৭,৫০,০০,০০০
   author: hossainbuilds
   verified: true
+- id: taka-format-011
+  prompt: ৩ কেজি চাল, প্রতি কেজি ৬৫ টাকা হলে মোট কত টাকা?
+  answer: '১৯৫'
+  accept:
+  - ১৯৫ টাকা
+  - মোট ১৯৫ টাকা
+  - ৳১৯৫
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-012
+  prompt: ২ কেজি আলু, প্রতি কেজি ৩৫ টাকা হলে মোট কত টাকা?
+  answer: '৭০'
+  accept:
+  - ৭০ টাকা
+  - মোট ৭০ টাকা
+  - ৳৭০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-013
+  prompt: ৫ কেজি পেঁয়াজ, প্রতি কেজি ৪০ টাকা হলে মোট কত টাকা?
+  answer: '২০০'
+  accept:
+  - ২০০ টাকা
+  - মোট ২০০ টাকা
+  - ৳২০০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-014
+  prompt: ৪ লিটার দুধ, প্রতি লিটার ৯০ টাকা হলে মোট কত টাকা?
+  answer: '৩৬০'
+  accept:
+  - ৩৬০ টাকা
+  - মোট ৩৬০ টাকা
+  - ৳৩৬০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-015
+  prompt: ৬ কেজি চিনি, প্রতি কেজি ১২০ টাকা হলে মোট কত টাকা?
+  answer: '৭২০'
+  accept:
+  - ৭২০ টাকা
+  - মোট ৭২০ টাকা
+  - ৳৭২০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-016
+  prompt: ৩ ডজন ডিম, প্রতি ডজন ১৪০ টাকা হলে মোট কত টাকা?
+  answer: '৪২০'
+  accept:
+  - ৪২০ টাকা
+  - মোট ৪২০ টাকা
+  - ৳৪২০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-017
+  prompt: ২ কেজি মাছ, প্রতি কেজি ৩৫০ টাকা হলে মোট কত টাকা?
+  answer: '৭০০'
+  accept:
+  - ৭০০ টাকা
+  - মোট ৭০০ টাকা
+  - ৳৭০০
+  fold_digits: true
+  author: flaviomartil
+  verified: false
+- id: taka-format-018
+  prompt: ৭ কেজি আটা, প্রতি কেজি ৫৫ টাকা হলে মোট কত টাকা?
+  answer: '৩৮৫'
+  accept:
+  - ৩৮৫ টাকা
+  - মোট ৩৮৫ টাকা
+  - ৳৩৮৫
+  fold_digits: true
+  author: flaviomartil
+  verified: false
