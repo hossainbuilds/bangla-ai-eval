@@ -50,3 +50,63 @@ cases:
   note: review by a native নোয়াখালীর speaker
   author: hossainbuilds
   verified: true
+- id: dialect-008
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'আঁই' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: আমি
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-009
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'হানি' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: পানি
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-010
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'হোলা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: ছেলে
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-011
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'কোনাই' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: কোথায়
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-012
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'টেঁয়া' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: টাকা
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-013
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'কাঁডল' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: কাঁঠাল
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-014
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'ককিয়া' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: পেঁপে
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-015
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'হিছা' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: ঝাড়ু
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-016
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'হাগল' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: পাগল
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
+- id: dialect-017
+  prompt: নোয়াখালীর আঞ্চলিক ভাষায় 'হোয়াদ' শব্দের প্রমিত বাংলা কী? এক শব্দে লেখো।
+  answer: স্বাদ
+  note: review by a native নোয়াখালীর speaker
+  author: faiyazmahmud75
+  verified: true
