@@ -68,3 +68,35 @@ cases:
   match: contains
   author: hossainbuilds
   verified: true
+- id: proverbs-011
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: গাছে কাঁঠাল ...'
+  answer: গোঁফে তেল
+  match: contains
+  author: vampire62
+  verified: false
+- id: proverbs-012
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: অতি চালাকের ...'
+  answer: গলায় দড়ি
+  match: contains
+  author: vampire62
+  verified: false
+- id: proverbs-013
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: ধরি মাছ ...'
+  answer: না ছুঁই পানি
+  match: contains
+  author: vampire62
+  verified: false
+- id: proverbs-014
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: এক হাতে ...'
+  answer: তালি বাজে না
+  match: contains
+  author: vampire62
+  verified: false
+- id: proverbs-015
+  prompt: 'এই বাংলা প্রবাদটির বাকি অংশ লেখো: দুষ্ট গরুর চেয়ে ...'
+  answer: শূন্য গোয়াল ভালো
+  accept:
+  - শূন্য গোয়াল ভাল
+  match: contains
+  author: vampire62
+  verified: false

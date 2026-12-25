@@ -65,3 +65,34 @@ cases:
   pattern: ^মহা\s*\+\s*উৎসব$
   author: hossainbuilds
   verified: true
+- id: grammar-011
+  prompt: '''ক্রয়'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: বিক্রয়
+  author: vampire62
+  verified: false
+- id: grammar-012
+  prompt: '''স্বাধীন'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: পরাধীন
+  author: vampire62
+  verified: false
+- id: grammar-013
+  prompt: '''আমদানি'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: রপ্তানি
+  accept:
+  - রফতানি
+  author: vampire62
+  verified: false
+- id: grammar-014
+  prompt: '''লাভ'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: ক্ষতি
+  accept:
+  - লোকসান
+  author: vampire62
+  verified: false
+- id: grammar-015
+  prompt: '''শত্রু'' শব্দের বিপরীত শব্দ কী? এক শব্দে লেখো।'
+  answer: মিত্র
+  accept:
+  - বন্ধু
+  author: vampire62
+  verified: false
